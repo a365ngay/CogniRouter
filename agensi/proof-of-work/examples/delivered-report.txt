@@ -1,0 +1,4 @@
+Invoice reconciliation report
+Invoices: 5
+Total: 500 USD
+Status: draft

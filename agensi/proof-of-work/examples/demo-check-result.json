@@ -1,0 +1,42 @@
+{
+  "structural_valid": true,
+  "integrity_state": "CHECKED_WITH_LIMITATIONS",
+  "claimed_decision": "NOT_READY",
+  "computed_decision": "NOT_READY",
+  "required_counts": {
+    "PASS": 1,
+    "PARTIAL": 0,
+    "FAIL": 1,
+    "UNKNOWN": 1,
+    "N/A": 0
+  },
+  "optional_counts": {
+    "PASS": 0,
+    "PARTIAL": 0,
+    "FAIL": 0,
+    "UNKNOWN": 0,
+    "N/A": 0
+  },
+  "applicable_required": 3,
+  "verified_fraction": "1/3",
+  "required_blockers": [
+    "R2",
+    "R3"
+  ],
+  "critical_blockers": [
+    "R2"
+  ],
+  "downgraded_to_unknown": [],
+  "evidence_checks": [
+    {
+      "id": "E1",
+      "state": "MATCH",
+      "note": "Hash and optional exact excerpt match; semantic correctness not checked"
+    }
+  ],
+  "limitations": [
+    "Does not establish semantic truth, source authenticity, applicability or evidence sufficiency.",
+    "Decision uses reviewer-supplied statuses, subject to local integrity downgrades.",
+    "Use a stable trusted evidence snapshot; concurrent filesystem changes are not defended against."
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "task": "Audit a sample office report",
+  "baseline": "Demo request v1: report must state invoice count (5), total (600 USD), and be approved.",
+  "revision": "demo-v1",
+  "scope": "Delivered text report only",
+  "methods": [
+    "Direct text inspection"
+  ],
+  "limitations": [
+    "No source invoices or approval system access."
+  ],
+  "criteria": [
+    {
+      "id": "R1",
+      "requirement": "State invoice count of 5",
+      "baseline_ref": "Demo request v1 clause 1",
+      "required": true,
+      "critical": false,
+      "critical_reason": "",
+      "status": "PASS",
+      "evidence_ids": [
+        "E1"
+      ],
+      "rationale": "Line 2 states 5. This checks stated count, not source invoice accuracy."
+    },
+    {
+      "id": "R2",
+      "requirement": "State total of 600 USD",
+      "baseline_ref": "Demo request v1 clause 2",
+      "required": true,
+      "critical": true,
+      "critical_reason": "Financial discrepancy",
+      "status": "FAIL",
+      "evidence_ids": [
+        "E1"
+      ],
+      "rationale": "Line 3 states 500 USD, not the required 600 USD."
+    },
+    {
+      "id": "R3",
+      "requirement": "Evidence of approval",
+      "baseline_ref": "Demo request v1 clause 3",
+      "required": true,
+      "critical": false,
+      "critical_reason": "",
+      "status": "UNKNOWN",
+      "evidence_ids": [],
+      "rationale": "Draft status observed, but no authoritative approval record was provided."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "kind": "local-file",
+      "origin": "demo delivered-report.txt",
+      "locator": "lines 1-4",
+      "revision": "demo-v1",
+      "observation": "The report states five invoices, 500 USD total, and draft status.",
+      "limitations": "Text inspection only; no approval system or source invoice data.",
+      "path": "delivered-report.txt",
+      "sha256": "c1c80e0d99080659e3d30fe29d3a40a0a614a5703ee1fbc301bfbade99e2847a",
+      "excerpt": {
+        "start_line": 1,
+        "end_line": 4,
+        "text": "Invoice reconciliation report\nInvoices: 5\nTotal: 500 USD\nStatus: draft"
+      }
+    }
+  ],
+  "decision": "NOT_READY"
+}

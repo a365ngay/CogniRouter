@@ -1,0 +1,315 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Proof of Work audit report",
+  "description": "Shape contract. Cross-record relationships, exact excerpt bounds and computed decision are checked by check_audit.py.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "task",
+    "baseline",
+    "revision",
+    "scope",
+    "methods",
+    "limitations",
+    "criteria",
+    "evidence",
+    "decision"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "task": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 20000
+    },
+    "baseline": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 20000
+    },
+    "revision": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 20000
+    },
+    "scope": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 20000
+    },
+    "methods": {
+      "type": "array",
+      "maxItems": 2000,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 20000
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "maxItems": 2000,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 20000
+      }
+    },
+    "criteria": {
+      "type": "array",
+      "maxItems": 2000,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "requirement",
+          "baseline_ref",
+          "rationale",
+          "required",
+          "critical",
+          "critical_reason",
+          "status",
+          "evidence_ids"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 20000
+          },
+          "requirement": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 20000
+          },
+          "baseline_ref": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 20000
+          },
+          "rationale": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 20000
+          },
+          "required": {
+            "type": "boolean"
+          },
+          "critical": {
+            "type": "boolean"
+          },
+          "critical_reason": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "status": {
+            "enum": [
+              "PASS",
+              "PARTIAL",
+              "FAIL",
+              "UNKNOWN",
+              "N/A"
+            ]
+          },
+          "evidence_ids": {
+            "type": "array",
+            "maxItems": 2000,
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 20000
+            },
+            "uniqueItems": true
+          }
+        },
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "critical": {
+                  "const": true
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "required": {
+                  "const": true
+                },
+                "critical_reason": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 20000
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "critical_reason": {
+                  "const": ""
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "status": {
+                  "enum": [
+                    "PASS",
+                    "PARTIAL",
+                    "FAIL"
+                  ]
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "evidence_ids": {
+                  "minItems": 1
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "evidence": {
+      "type": "array",
+      "maxItems": 2000,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "origin",
+          "locator",
+          "revision",
+          "observation",
+          "limitations",
+          "kind"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 20000
+          },
+          "origin": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 20000
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 20000
+          },
+          "revision": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 20000
+          },
+          "observation": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 20000
+          },
+          "limitations": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 20000
+          },
+          "kind": {
+            "enum": [
+              "local-file",
+              "observed-tool",
+              "supplied-report",
+              "claim"
+            ]
+          },
+          "path": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 1024
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "excerpt": {
+            "type": "object",
+            "required": [
+              "start_line",
+              "end_line",
+              "text"
+            ],
+            "properties": {
+              "start_line": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "end_line": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "text": {
+                "type": "string",
+                "maxLength": 20000
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "kind": {
+                  "const": "local-file"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "path",
+                "sha256"
+              ]
+            },
+            "else": {
+              "not": {
+                "anyOf": [
+                  {
+                    "required": [
+                      "path"
+                    ]
+                  },
+                  {
+                    "required": [
+                      "sha256"
+                    ]
+                  },
+                  {
+                    "required": [
+                      "excerpt"
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "decision": {
+      "enum": [
+        "READY",
+        "NOT_READY"
+      ]
+    }
+  },
+  "additionalProperties": false
+}

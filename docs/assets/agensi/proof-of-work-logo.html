@@ -1,0 +1,40 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>html,body{margin:0;padding:0;background:transparent}svg{display:block}</style></head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10B981"/>
+      <stop offset="1" stop-color="#064E3B"/>
+    </linearGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#022C22" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <!-- tile -->
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+
+  <!-- evidence document -->
+  <g filter="url(#sh)">
+    <path d="M118 96 h190 l66 66 v236 a20 20 0 0 1 -20 20 h-236 a20 20 0 0 1 -20 -20 v-282 a20 20 0 0 1 20 -20 z" fill="#FFFFFF"/>
+  </g>
+  <path d="M308 96 v46 a20 20 0 0 0 20 20 h46 z" fill="#D1FAE5"/>
+
+  <!-- checklist rows -->
+  <path d="M138 186 l14 14 l26 -28" fill="none" stroke="#059669" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="198" y="178" width="120" height="16" rx="8" fill="#A7F3D0"/>
+  <path d="M138 250 l14 14 l26 -28" fill="none" stroke="#059669" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="198" y="242" width="96" height="16" rx="8" fill="#A7F3D0"/>
+  <circle cx="158" cy="318" r="13" fill="none" stroke="#9CA3AF" stroke-width="10"/>
+  <rect x="198" y="310" width="72" height="16" rx="8" fill="#E5E7EB"/>
+
+  <!-- magnifier -->
+  <g filter="url(#sh)">
+    <path d="M384 384 L432 432" stroke="#FFD866" stroke-width="36" stroke-linecap="round"/>
+    <circle cx="336" cy="336" r="74" fill="#ECFDF5" stroke="#FFD866" stroke-width="22"/>
+  </g>
+  <path d="M302 338 l24 24 l46 -50" fill="none" stroke="#047857" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</body></html>
