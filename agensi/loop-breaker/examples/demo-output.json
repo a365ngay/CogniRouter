@@ -1,0 +1,15 @@
+{
+  "action": "SWITCH_STRATEGY",
+  "fingerprint": "auth-401-after-refresh",
+  "matching_attempts": 2,
+  "failed_attempts": 2,
+  "repeated_strategies": [
+    "increase timeout"
+  ],
+  "remaining_retry_budget": 2,
+  "attempt_ids": [
+    "A1",
+    "A2"
+  ],
+  "verified_fixed": false
+}

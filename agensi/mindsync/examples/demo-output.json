@@ -1,0 +1,38 @@
+{
+  "proposed_profile": [
+    {
+      "key": "report.style",
+      "scope": "global",
+      "value": "Use concise evidence-based summaries",
+      "source": "approved preference P1"
+    },
+    {
+      "key": "report.style",
+      "scope": "project-a",
+      "value": "Separate actual results from planned work",
+      "source": "approved correction P2"
+    }
+  ],
+  "active_rules": [
+    {
+      "key": "report.style",
+      "scope": "project-a",
+      "value": "Separate actual results from planned work",
+      "source": "approved correction P2"
+    }
+  ],
+  "applied": [
+    "report.style"
+  ],
+  "pending": [
+    {
+      "key": "code.tests",
+      "scope": "project-a",
+      "value": "Write regression tests",
+      "source": "candidate P3"
+    }
+  ],
+  "conflicts": [],
+  "rejected": [],
+  "persisted": false
+}

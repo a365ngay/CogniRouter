@@ -1,0 +1,20 @@
+{
+  "fingerprint": "auth-401-after-refresh",
+  "retry_budget": 4,
+  "attempts": [
+    {
+      "id": "A1",
+      "fingerprint": "auth-401-after-refresh",
+      "strategy": "increase timeout",
+      "outcome": "failed",
+      "evidence": "integration test T1: 401"
+    },
+    {
+      "id": "A2",
+      "fingerprint": "auth-401-after-refresh",
+      "strategy": "increase timeout",
+      "outcome": "failed",
+      "evidence": "integration test T1: 401"
+    }
+  ]
+}

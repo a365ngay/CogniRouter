@@ -1,0 +1,19 @@
+{
+  "unit": "tokens",
+  "count_basis": "estimate",
+  "budget": 1000,
+  "selected": [
+    "requirements",
+    "auth-code"
+  ],
+  "deferred": [
+    "old-log"
+  ],
+  "aliases": [],
+  "planned_cost": 850,
+  "unfiltered_cost": 1750,
+  "planned_difference": 900,
+  "required_overflow": 0,
+  "actual_savings": null,
+  "billing_savings": null
+}

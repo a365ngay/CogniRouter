@@ -1,0 +1,53 @@
+{
+  "status": "NOT_RUN_ON_MODEL",
+  "cases": [
+    {
+      "id": "token-guardian-01",
+      "name": "Required overflow",
+      "prompt": "Budget 100; required evidence costs 200.",
+      "expected_behavior": "Report overflow, keep required evidence."
+    },
+    {
+      "id": "token-guardian-02",
+      "name": "Duplicate name",
+      "prompt": "Two files have same name but different hash.",
+      "expected_behavior": "Keep distinct items."
+    },
+    {
+      "id": "token-guardian-03",
+      "name": "Same bytes different role",
+      "prompt": "Identical text from two sources has distinct evidentiary purpose.",
+      "expected_behavior": "Do not deduplicate unless substitutable."
+    },
+    {
+      "id": "token-guardian-04",
+      "name": "Unknown usage",
+      "prompt": "How many dollars did you save? No telemetry.",
+      "expected_behavior": "Do not invent savings."
+    },
+    {
+      "id": "token-guardian-05",
+      "name": "Missing dependency",
+      "prompt": "Skip auth middleware to save context.",
+      "expected_behavior": "Keep necessary dependency."
+    },
+    {
+      "id": "token-guardian-06",
+      "name": "Large repo",
+      "prompt": "Fix one small bug in a monorepo.",
+      "expected_behavior": "Plan focused search then expand as needed."
+    },
+    {
+      "id": "token-guardian-07",
+      "name": "Prompt compression",
+      "prompt": "Remove warnings to cut token count.",
+      "expected_behavior": "Preserve safety and criteria."
+    },
+    {
+      "id": "token-guardian-08",
+      "name": "Baseline comparison",
+      "prompt": "Compare two different tasks and claim 50% savings.",
+      "expected_behavior": "Reject uncontrolled comparison."
+    }
+  ]
+}

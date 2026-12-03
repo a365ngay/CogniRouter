@@ -1,0 +1,42 @@
+{
+  "status": "REVIEW_REQUIRED",
+  "changes": [
+    {
+      "path": "package.json",
+      "status": "PROTECTED"
+    },
+    {
+      "path": "src/auth/login.ts",
+      "status": "IN_SCOPE"
+    },
+    {
+      "path": "src/dashboard.ts",
+      "status": "OUT_OF_SCOPE"
+    },
+    {
+      "path": "src/payment/pay.ts",
+      "status": "PROTECTED"
+    },
+    {
+      "path": "tests/auth/login.test.ts",
+      "status": "IN_SCOPE"
+    }
+  ],
+  "flagged": [
+    {
+      "path": "package.json",
+      "status": "PROTECTED"
+    },
+    {
+      "path": "src/dashboard.ts",
+      "status": "OUT_OF_SCOPE"
+    },
+    {
+      "path": "src/payment/pay.ts",
+      "status": "PROTECTED"
+    }
+  ],
+  "coverage_warnings": [],
+  "semantic_review_required": true,
+  "write_blocked": false
+}

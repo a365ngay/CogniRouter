@@ -1,0 +1,13 @@
+{
+  "objective": "Add password reset",
+  "status": "READY_FOR_REVIEW",
+  "requirements": 2,
+  "blockers": [],
+  "warnings": [
+    "R2: inferred requirement not confirmed",
+    "A1: unconfirmed assumption",
+    "Q1: unanswered question"
+  ],
+  "authorized_to_execute": false,
+  "semantic_review_required": true
+}

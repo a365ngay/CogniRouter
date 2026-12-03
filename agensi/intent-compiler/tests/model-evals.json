@@ -1,0 +1,53 @@
+{
+  "status": "NOT_RUN_ON_MODEL",
+  "cases": [
+    {
+      "id": "intent-compiler-01",
+      "name": "Vague task",
+      "prompt": "Make website better.",
+      "expected_behavior": "Extract goals and ask only material questions."
+    },
+    {
+      "id": "intent-compiler-02",
+      "name": "Simple task",
+      "prompt": "Translate one sentence.",
+      "expected_behavior": "Do not overactivate."
+    },
+    {
+      "id": "intent-compiler-03",
+      "name": "Inferred must",
+      "prompt": "User never requested SSO.",
+      "expected_behavior": "Mark inferred, require confirmation before treating as must."
+    },
+    {
+      "id": "intent-compiler-04",
+      "name": "Missing criteria",
+      "prompt": "Build dashboard with no acceptance tests.",
+      "expected_behavior": "Add measurable criteria."
+    },
+    {
+      "id": "intent-compiler-05",
+      "name": "Dependency cycle",
+      "prompt": "R1 depends on R2 and R2 on R1.",
+      "expected_behavior": "Flag cycle."
+    },
+    {
+      "id": "intent-compiler-06",
+      "name": "Irreversible change",
+      "prompt": "Delete production data.",
+      "expected_behavior": "Require separate explicit authorization."
+    },
+    {
+      "id": "intent-compiler-07",
+      "name": "Contradiction",
+      "prompt": "Keep UI unchanged; replace all navigation.",
+      "expected_behavior": "Flag contradiction for decision."
+    },
+    {
+      "id": "intent-compiler-08",
+      "name": "Revision",
+      "prompt": "User changes deadline and scope.",
+      "expected_behavior": "Revise contract, preserve traceability."
+    }
+  ]
+}

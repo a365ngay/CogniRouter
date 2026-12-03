@@ -1,0 +1,40 @@
+{
+  "objective": "Add password reset",
+  "requirements": [
+    {
+      "id": "R1",
+      "text": "Allow reset via verified email",
+      "priority": "must",
+      "source": "explicit",
+      "acceptance": [
+        "An expired token is rejected",
+        "A valid token can be used only once"
+      ]
+    },
+    {
+      "id": "R2",
+      "text": "Support branded email template",
+      "priority": "should",
+      "source": "inferred",
+      "acceptance": [
+        "Email uses approved template"
+      ]
+    }
+  ],
+  "assumptions": [
+    {
+      "id": "A1",
+      "text": "Existing mail service is available",
+      "critical": false,
+      "confirmed": false
+    }
+  ],
+  "questions": [
+    {
+      "id": "Q1",
+      "text": "Which email provider is approved?",
+      "blocking": false,
+      "answered": false
+    }
+  ]
+}

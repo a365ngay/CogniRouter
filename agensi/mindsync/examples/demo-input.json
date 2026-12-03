@@ -1,0 +1,27 @@
+{
+  "scope": "project-a",
+  "profile": [
+    {
+      "key": "report.style",
+      "scope": "global",
+      "value": "Use concise evidence-based summaries",
+      "source": "approved preference P1"
+    }
+  ],
+  "candidates": [
+    {
+      "key": "report.style",
+      "scope": "project-a",
+      "value": "Separate actual results from planned work",
+      "source": "approved correction P2",
+      "approved": true
+    },
+    {
+      "key": "code.tests",
+      "scope": "project-a",
+      "value": "Write regression tests",
+      "source": "candidate P3",
+      "approved": false
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "unit": "tokens",
+  "budget": 1000,
+  "count_basis": "estimate",
+  "items": [
+    {
+      "id": "requirements",
+      "cost": 400,
+      "required": true
+    },
+    {
+      "id": "auth-code",
+      "cost": 450,
+      "priority": 10
+    },
+    {
+      "id": "old-log",
+      "cost": 900,
+      "priority": 1
+    }
+  ]
+}

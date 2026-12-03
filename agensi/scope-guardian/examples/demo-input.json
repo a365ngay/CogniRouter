@@ -1,0 +1,17 @@
+{
+  "allow": [
+    "src/auth/*",
+    "tests/auth/*"
+  ],
+  "protect": [
+    "src/payment/*",
+    "package.json"
+  ],
+  "changes": [
+    "src/auth/login.ts",
+    "tests/auth/login.test.ts",
+    "src/payment/pay.ts",
+    "package.json",
+    "src/dashboard.ts"
+  ]
+}

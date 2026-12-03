@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Loop Breaker input",
+  "type": "object",
+  "properties": {
+    "fingerprint": {
+      "type": "string",
+      "minLength": 1
+    },
+    "retry_budget": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "repeat_threshold": {
+      "type": "integer",
+      "minimum": 2
+    },
+    "attempts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "fingerprint": {
+            "type": "string",
+            "minLength": 1
+          },
+          "strategy": {
+            "type": "string",
+            "minLength": 1
+          },
+          "outcome": {
+            "enum": [
+              "failed",
+              "passed",
+              "unknown"
+            ]
+          },
+          "evidence": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "fingerprint",
+          "strategy",
+          "outcome"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "fingerprint",
+    "attempts"
+  ],
+  "additionalProperties": false
+}

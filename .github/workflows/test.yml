@@ -21,5 +21,9 @@ jobs:
         with:
           python-version: ${{ matrix.python }}
       - run: python -m unittest discover -s tests -v
+      - name: Agensi skill tests (Python 3.10+)
+        if: matrix.python != '3.8'
+        shell: bash
+        run: for d in agensi/*/tests; do (cd "${d%/tests}" && python -m unittest discover -s tests -v) || exit 1; done
       - run: python installer/cognirouter.py install --home ./.ci-home --hosts all --no-upstream
       - run: python installer/cognirouter.py status --home ./.ci-home

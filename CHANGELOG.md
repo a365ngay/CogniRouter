@@ -6,6 +6,7 @@
 - `agensi/`: free Agensi skill packages `user-story-writer` and `test-case-generator` (not part of the bundle), with listing copy, logos and `agensi/package.py` to build the upload zips.
 - `agensi/`: three more free packages: `sql-query-clinic`, `db-migration-reviewer`, `incident-postmortem`.
 - `agensi/`: free package `proof-of-work` (acceptance review of delivered work with an optional standard-library audit checker).
+- `agensi/`: five free AI SuperCore packages: `intent-compiler`, `mindsync`, `scope-guardian`, `token-guardian`, `loop-breaker`. Their engines now read UTF-8 JSON with or without BOM and always print UTF-8 (fixes failures on Windows consoles and PowerShell-written files); docs give `python3`/`py -3` per OS; CI runs every `agensi/*/tests` suite on Ubuntu, Windows and macOS.
 
 ## 1.1.0 - 2026-11-26
 
