@@ -1,6 +1,6 @@
 # Listing: Intent Compiler
 
-- **Title:** Intent Compiler: Turn Vague Requests into Testable Work Contracts
+- **Title:** Intent Compiler: Vague Requests to Testable Contracts
 - **Price:** Free
 - **Category:** Productivity (secondary: Product Management, Code Quality)
 - **Tags:** requirements, acceptance-criteria, prompt-engineering, planning, specification, assumptions, ai-agents, task-breakdown, clarification, definition-of-done

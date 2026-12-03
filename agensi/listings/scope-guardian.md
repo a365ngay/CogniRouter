@@ -1,6 +1,6 @@
 # Listing: Scope Guardian
 
-- **Title:** Scope Guardian: Catch Changes Outside the Agreed Scope
+- **Title:** Scope Guardian: Catch AI Changes Outside the Agreed Scope
 - **Price:** Free
 - **Category:** Code Quality (secondary: Testing & Debugging, DevOps & Infrastructure)
 - **Tags:** code-review, scope-creep, git-diff, refactoring, protected-files, change-control, ai-agents, safety, baseline, guardrails
@@ -9,7 +9,7 @@
 
 ## Short description (one line)
 
-Agree on what may change, snapshot the repo, then check every changed path: in scope, protected, or out of scope. Fix the requested thing without silently changing everything else.
+Agree on what may change, then check every changed path: in scope, protected, or out of scope. Fix the requested thing without silently changing everything else.
 
 ## Long description
 

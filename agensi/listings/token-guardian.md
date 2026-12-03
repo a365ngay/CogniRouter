@@ -1,6 +1,6 @@
 # Listing: Token Guardian
 
-- **Title:** Token Guardian: Plan Your Context Budget Without Losing Evidence
+- **Title:** Token Guardian: Plan Context Budget Without Losing Evidence
 - **Price:** Free
 - **Category:** Productivity (secondary: Code Quality, Data & Analytics)
 - **Tags:** context-window, tokens, cost, large-codebase, deduplication, prioritization, ai-agents, budget, long-tasks, efficiency
@@ -9,7 +9,7 @@
 
 ## Short description (one line)
 
-Spend context where it matters: rank what the agent must read, keep required evidence even over budget, defer the rest, skip exact duplicates safely, and report only savings you actually measured.
+Spend context where it matters: rank what the agent must read, keep required evidence even over budget, defer the rest, and report only savings you actually measured.
 
 ## Long description
 

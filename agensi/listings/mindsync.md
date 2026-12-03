@@ -1,6 +1,6 @@
 # Listing: MindSync
 
-- **Title:** MindSync: A Portable, User-Approved AI Working Profile
+- **Title:** MindSync: Portable, User-Approved AI Work Preferences
 - **Price:** Free
 - **Category:** Productivity (secondary: Writing & Documentation, Code Quality)
 - **Tags:** preferences, memory, conventions, personalization, ai-agents, profile, coding-standards, style-guide, privacy, portable
